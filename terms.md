@@ -14,3 +14,4 @@ By utilizing BlackVerification inside your Discord server, you agree to comply w
 
 ### 3. Limitations
 * The bot provides name fetching based on available platform APIs. The developers are not liable for any incorrect names provided by third-party platforms or subsequent administrative actions taken inside the server.
+developed by #5vc7.
